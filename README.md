@@ -94,7 +94,7 @@ Example: a gear assembly (14 / 9 teeth, 1 : 1.56 ratio) exported as STEP.
 
 ## 🏆 Achievement
 
-> 🥈 **2nd place, "Best Invention" competition**, Bukhara region
+> 🥈 **2nd place, "Best Invention" competition**, Bukhara region<br>
 > II degree diploma, August 30, 2025, organized by Robots & Me
 
 ---
@@ -121,15 +121,6 @@ Planned modules: **Academy**, **MJskill**, **MJcontest**, **Store**, **Marketpla
   <img src="https://img.shields.io/badge/Autodesk_Fusion-F58025?style=for-the-badge&logo=autodesk&logoColor=white" alt="Autodesk Fusion">
   <img src="https://img.shields.io/badge/3D_Printing-333333?style=for-the-badge&logo=prusa3d&logoColor=white" alt="3D printing">
   <img src="https://img.shields.io/badge/Robotics-E7352C?style=for-the-badge&logo=probot&logoColor=white" alt="Robotics">
-</p>
-
----
-
-## 📊 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Muhammadjon0707&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub stats" height="170">
-  <img src="https://streak-stats.demolab.com?user=Muhammadjon0707&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" height="170">
 </p>
 
 ---
