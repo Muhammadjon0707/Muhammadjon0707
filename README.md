@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=230&section=header&text=Muhammadjon%20Ne'matov&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Founder%20of%20MJVortex%20%C2%B7%20AI%20%26%20Technology%20Innovator&descSize=18&descAlignY=58&animation=fadeIn" alt="Muhammadjon Ne'matov, Founder of MJVortex, AI and Technology Innovator" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=230&section=header&text=Muhammadjon%20Ne'matov&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Founder%20of%20MJVortex%20%C2%B7%20AI%20and%20Technology%20Innovator&descSize=18&descAlignY=58&animation=fadeIn" alt="Muhammadjon Ne'matov, Founder of MJVortex, AI and Technology Innovator" width="100%">
 </p>
 
 <p align="center">
